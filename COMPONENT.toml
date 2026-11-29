@@ -3,13 +3,13 @@
 # ---
 
 [component]
-name = ""
-kind = ""
-version = ""
-format = ""
-id = "sigmaos-"
+name = "sigmaos-profile-spec"
+kind = "specification"
+version = "0.1.0"
+format = "json-schema"
+id = "sigmaos-profile-spec"
 license = "GPL-3.0-or-later"
-description = "SigmaOS  component"
+description = "JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles."
 
 [component.metadata]
 category = "sigmaos"
@@ -17,12 +17,12 @@ branch = "main"
 docs = "github-wiki"
 
 [contract]
-provides = [""]
+provides = ["specification"]
 depends_on = []
 
 [maturity]
 status = "Stable"
-test_evidence = "Component builds and functions correctly"
-next_milestone = "Integration with system profile"
+test_evidence = "Schema validation tests"
+next_milestone = "Profile migration tools"
 
 # ---
