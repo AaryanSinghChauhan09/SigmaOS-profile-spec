@@ -1,0 +1,22 @@
+# AGENTS — SigmaOS-profile-spec
+
+JSON schema specification for SigmaOS system profiles.
+
+Automated agents working on this component must:
+- Keep the schema compatible with existing profile consumers.
+- Follow JSON Schema draft-07 specification.
+- Keep all documentation SigmaOS-native.
+- Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
+
+## Build & Test
+
+```sh
+# Validate schema
+python3 -c "import json; json.load(open('schema.json'))"
+```
+
+## Rules
+
+- GPL-3.0-or-later license.
+- Schema must remain backward compatible.
+- Component manifest: `COMPONENT.toml`.

@@ -1,0 +1,21 @@
+{
+  "component": {
+    "name": "sigmaos-profile-spec",
+    "kind": "spec",
+    "version": "1.0.0",
+    "format": "json",
+    "stability": "stable",
+    "language": "json",
+    "description": "JSON schema specification for SigmaOS declarative system profiles",
+    "upstream": []
+  },
+  "contract": {
+    "provides": ["profile_schema"],
+    "depends_on": []
+  },
+  "maturity": {
+    "status": "Implemented",
+    "test_evidence": "Schema validates correctly",
+    "next_milestone": "Add profile examples and validation tooling"
+  }
+}
