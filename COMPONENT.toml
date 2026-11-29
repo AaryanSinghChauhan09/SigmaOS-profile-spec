@@ -1,21 +1,28 @@
-{
-  "component": {
-    "name": "sigmaos-profile-spec",
-    "kind": "spec",
-    "version": "1.0.0",
-    "format": "json",
-    "stability": "stable",
-    "language": "json",
-    "description": "JSON schema specification for SigmaOS declarative system profiles",
-    "upstream": []
-  },
-  "contract": {
-    "provides": ["profile_schema"],
-    "depends_on": []
-  },
-  "maturity": {
-    "status": "Implemented",
-    "test_evidence": "Schema validates correctly",
-    "next_milestone": "Add profile examples and validation tooling"
-  }
-}
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = ""
+kind = ""
+version = ""
+format = ""
+id = "sigmaos-"
+license = "GPL-3.0-or-later"
+description = "SigmaOS  component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = [""]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Component builds and functions correctly"
+next_milestone = "Integration with system profile"
+
+# ---
