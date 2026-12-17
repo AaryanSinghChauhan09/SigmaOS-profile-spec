@@ -20,3 +20,7 @@ python3 -c "import json; json.load(open('schema.json'))"
 - GPL-3.0-or-later license.
 - Schema must remain backward compatible.
 - Component manifest: `COMPONENT.toml`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-profile-spec-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
