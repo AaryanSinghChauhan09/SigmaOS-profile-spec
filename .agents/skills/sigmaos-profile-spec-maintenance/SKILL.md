@@ -1,6 +1,6 @@
 ---
 name: sigmaos-profile-spec-maintenance
-description: Maintain SigmaOS-profile-spec (sigmaos): JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles.
+description: "Maintain SigmaOS-profile-spec (sigmaos): JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles."
 ---
 
 # SigmaOS-profile-spec Maintenance & Parity Skill
