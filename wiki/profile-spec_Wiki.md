@@ -1,6 +1,6 @@
 # SigmaOS-profile-spec Component Wiki
 
-JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles.
+JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles
 
 ## Overview
 
