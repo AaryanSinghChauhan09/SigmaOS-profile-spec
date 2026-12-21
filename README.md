@@ -59,4 +59,4 @@ Profiles are consumed by `sigmaos-system-profile` for declarative configuration 
 ## See Also
 
 - [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — Profile resolver
-- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-installer) — Installation wizard
+- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer) — Installation wizard
