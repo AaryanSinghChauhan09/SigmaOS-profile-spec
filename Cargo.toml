@@ -3,7 +3,7 @@ name = "sigmaos-profile-spec"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-profile-spec"
+description = "JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles."
 [[bin]]
 name = "sigmaos-profile-spec"
 path = "src/main.rs"
