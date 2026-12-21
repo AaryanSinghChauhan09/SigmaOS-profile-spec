@@ -4,7 +4,7 @@ JSON schema specification for SigmaOS system profiles. Defines the structure for
 
 ## Overview
 
-`SigmaOS-profile-spec` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-profile-spec` — JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
