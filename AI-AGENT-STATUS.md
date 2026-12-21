@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-profile-spec
 - **Description:** JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles.
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
