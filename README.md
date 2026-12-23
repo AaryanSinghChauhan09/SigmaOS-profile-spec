@@ -56,6 +56,12 @@ Each component entry requires:
 
 Profiles are consumed by `sigmaos-system-profile` for declarative configuration and by the installer for component selection.
 
+## What's next
+
+- Declared next milestone: Profile migration tools
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — Profile resolver
