@@ -8,6 +8,7 @@ kind = "specification"
 version = "0.1.0"
 format = "json-schema"
 id = "sigmaos-profile-spec"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles."
 
