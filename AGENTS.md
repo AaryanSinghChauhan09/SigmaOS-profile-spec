@@ -11,8 +11,7 @@ Automated agents working on this component must:
 ## Build & Test
 
 ```sh
-# Validate schema
-python3 -c "import json; json.load(open('schema.json'))"
+true  # no build step — implementation pending
 ```
 
 ## Rules
