@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-profile-spec"
+name = "SigmaOS-profile-spec"
 kind = "specification"
 version = "0.1.0"
 format = "json-schema"
